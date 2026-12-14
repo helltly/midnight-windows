@@ -34,6 +34,10 @@ and a consistent monochrome aesthetic.
 - Visual Studio Code integration
 - No external dependencies
 
+## Preview
+
+![Midnight Terminal](terminal-preview.png)
+
 ## Files
 
 | File | Description |
@@ -65,9 +69,10 @@ $global:MidnightDeveloper = "your-name"
 $global:MidnightEnvironment = "vs code"
 ```
 
-## Preview
+## Design philosophy
 
-Screenshots coming soon.
+A clean developer environment without unnecessary
+visual elements or external dependencies.
 
 ---
 
