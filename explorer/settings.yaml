@@ -1,0 +1,159 @@
+showSettings: 1
+sidebarWidth: 200
+theme: onyx
+backdrop: mica
+backdropDarkness: 15
+panelStyle: dark
+panelDarkness: 65
+panelGap: 4
+panelRadius: 8
+panelColor: ''
+headerInPanel: 1
+showStatusBar: 1
+showGitBranch: 1
+showViewButtons: 1
+showSplitButton: 0
+navButtonsInSidebar: 0
+navButtonGap: -10
+sidebar:
+  showHome: 1
+  showFavorites: 1
+  showFavoritesLabel: 0
+  favoritesLayout: grid
+  favoriteColumns: 3
+  favoriteLabels: 1
+  favoriteSpecialIcons: 1
+  showDrives: 1
+  showUserFolder: 0
+  showShelf: 1
+separators:
+  afterHome: 1
+  afterFavorites: 0
+  afterNavigationBar: 0
+  afterCommandBar: 1
+itemFont: ''
+itemFontSize: 0
+itemPadding:
+  left: 2
+  right: 2
+  top: 4
+  bottom: 4
+selection:
+  rounded: 1
+  radius: 6
+  color: ''
+  roundedMarquee: 1
+homeStyleDragImage: 1
+modernDriveBars: 1
+doubleClickUp: 1
+defaultFolder: explorer
+defaultFolderPath: ''
+singleWindow: 0
+customMenu: 1
+customMenuMiddleClick: 0
+customMenuItems:
+  - name: Open in Terminal
+    action: run
+    command: wt.exe
+    arguments: '-d "%folder%"'
+    showFor: always
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: Command Prompt
+    action: run
+    command: cmd.exe
+    arguments: ''
+    showFor: always
+    submenu: Open shell here
+    icon: ''
+    admin: 0
+  - name: PowerShell
+    action: run
+    command: powershell.exe
+    arguments: '-NoExit'
+    showFor: always
+    submenu: Open shell here
+    icon: ''
+    admin: 0
+  - name: PowerShell (administrator)
+    action: run
+    command: powershell.exe
+    arguments: '-NoExit -Command "Set-Location -LiteralPath ''%folder%''"'
+    showFor: always
+    submenu: Open shell here
+    icon: ''
+    admin: 1
+  - name: Open with Notepad
+    action: run
+    command: notepad.exe
+    arguments: '"%first%"'
+    showFor: files
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: ''
+    action: separator
+    command: ''
+    arguments: ''
+    showFor: always
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: Copy path
+    action: copyPath
+    command: ''
+    arguments: ''
+    showFor: always
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: Copy name
+    action: copyName
+    command: ''
+    arguments: ''
+    showFor: selection
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: ''
+    action: separator
+    command: ''
+    arguments: ''
+    showFor: always
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: New folder
+    action: newFolder
+    command: ''
+    arguments: ''
+    showFor: noSelection
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: New text document
+    action: newTextFile
+    command: ''
+    arguments: ''
+    showFor: noSelection
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: ''
+    action: separator
+    command: ''
+    arguments: ''
+    showFor: always
+    submenu: ''
+    icon: ''
+    admin: 0
+  - name: Properties
+    action: properties
+    command: ''
+    arguments: ''
+    showFor: always
+    submenu: ''
+    icon: ''
+    admin: 0
+defaultMenuCtrlAlt: 0
