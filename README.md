@@ -9,8 +9,7 @@ A custom Windows experience designed for minimalism.
 
 ![Windows](https://img.shields.io/badge/Windows-121214?style=flat-square&logo=windows&logoColor=white)
 ![Windhawk](https://img.shields.io/badge/Windhawk-121214?style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-121214?style=flat-square)
-
+![VS Code](https://img.shields.io/badge/VS%20Code-121214?style=flat-square)
 </div>
 
 ---
@@ -31,7 +30,7 @@ Every detail is designed to complement the overall aesthetic.
 - Custom monochrome Start button
 - Chrome customization
 - Windhawk configurations
-- Custom PowerShell terminal
+- Custom development environment
 - Minimalist desktop experience
 
 ## Design Philosophy
